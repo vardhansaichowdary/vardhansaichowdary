@@ -67,6 +67,7 @@ Automates attendance tracking and record management.
 
 ## 📜 Certifications
 
+- Claude Academy: Building Effective Human-Agent Teams (beta), course completion badge, Dec 2026
 - Tata (Forage): GenAI Powered Data Analytics Job Simulation
 - IBM: Getting Started with Artificial Intelligence
 - Infosys: C Programming
