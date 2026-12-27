@@ -1,16 +1,72 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vardhansaichowdary/vardhansaichowdary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:155E75,100:4A8C9F&height=200&section=header&text=Bandaru%20Vardhansai&fontSize=50&fontColor=ffffff&fontAlignY=40" width="100%" alt="Bandaru Vardhansai"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Web+%7C+Java+%7C+Python;Building+for+Real-World+Problems" alt="Aspiring Software Developer"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 👋 About Me
+
+- 🎓 Second-year **B.Tech CSE** student at CMR University, Bengaluru (CGPA **8.7/10**)
+- 🚗 Built **VEHORA**, a QR-based vehicle identity platform
+- 🧩 Solved **100+ problems** on LeetCode
+- 🏆 Qualified for **Round 2** of the AWS Hackathon
+- 🤝 Open to **internships** and **collaboration**
+
+> *Learn it, build it, improve it.*
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+**Database**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🚗 VEHORA: Vehicle Digital Identity Platform
+Scan a QR code to get essential vehicle details, with owner privacy protection, accident emergency assistance, wrong-parking reporting and buy/sell features.
+
+`HTML` `CSS` `JavaScript`
+
+### ♻️ Waste Management System
+A web platform to improve waste collection, segregation and recycling.
+
+`HTML` `CSS` `JavaScript`
+
+### 📋 Student Attendance Management System
+Automates attendance tracking and record management.
+
+`Java` `MySQL`
+
+---
+
+## 📜 Certifications
+
+- Tata (Forage): GenAI Powered Data Analytics Job Simulation
+- IBM: Getting Started with Artificial Intelligence
+- Infosys: C Programming
+- HackerRank: Python
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/vardhansaichowdary)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vardhansai2007@gmail.com)
